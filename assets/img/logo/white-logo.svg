@@ -1,0 +1,19 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icono geométrico - parte azul (superior izquierda) en blanco -->
+  <path d="M8 30 L23 20 L23 35 L15.5 39.5 Z" fill="white"/>
+  
+  <!-- Icono geométrico - parte naranja (inferior derecha) en blanco -->
+  <path d="M15.5 39.5 L23 35 L38 25 L38 40 L23 50 Z" fill="white"/>
+  
+  <!-- Parte adicional azul superior en blanco -->
+  <path d="M23 20 L38 10 L38 25 L23 35 Z" fill="white"/>
+  
+  <!-- Línea vertical divisoria en blanco -->
+  <rect x="57" y="10" width="2" height="40" fill="white"/>
+  
+  <!-- Texto MW en blanco -->
+  <text x="70" y="38" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="white">MW</text>
+  
+  <!-- Texto ENERGY en blanco -->
+  <text x="70" y="52" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="white" letter-spacing="1.5">ENERGY</text>
+</svg>
