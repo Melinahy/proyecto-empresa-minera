@@ -765,12 +765,12 @@ a.icon {
   background: #fff !important;
   color: var(--theme) !important;
 }
-/* Texto blanco en hover */
+/* Texto negro en hover (sin efecto azul) */
 .service-box-items:hover .content .service-list li {
-  color: #fff !important;
+  color: #0d0d0e !important;
 }
 .service-box-items:hover .content .service-list li::before {
-  color: #fff !important;
+  color: #0d0d0e !important;
 }
 
 /* ========================================
@@ -916,14 +916,19 @@ a.icon {
 }
 
 /* ========================================
-   FIX: Achievement - imagen de fondo con overlay azul
+   FIX: Achievement - fondo azul con letras blancas
    ======================================== */
 .achievement-wrapper {
-  background: var(--theme) !important;
+  background: #083d6e !important;
   position: relative;
   overflow: hidden;
   margin-right: 0 !important;
   border-radius: 10px;
+}
+.achievement-wrapper .section-title h2,
+.achievement-wrapper .counter-items h2,
+.achievement-wrapper .counter-items p {
+  color: #ffffff !important;
 }
 .achievement-wrapper .counter-area {
   gap: 50px !important;
@@ -1060,4 +1065,49 @@ a.icon {
     line-height: 40px !important;
     font-size: 12px !important;
   }
+}
+
+/* ========================================
+   QUITAR HOVER AZUL EN CUADROS DE SERVICIOS
+   ======================================== */
+.service-box-items::before {
+  background-color: #ffffff !important;
+  transition: none !important;
+}
+.service-box-items::after {
+  display: none !important;
+}
+.service-box-items,
+.service-box-items:hover {
+  background-color: #ffffff !important;
+}
+.service-box-items *,
+.service-box-items:hover * {
+  color: #0d0d0e !important;
+}
+.service-box-items .icon::before,
+.service-box-items:hover .icon::before {
+  filter: none !important;
+}
+
+/* ========================================
+   FOOTER - LOGO
+   ======================================== */
+.single-footer-widget .widget-head img {
+  border-radius: 6px;
+}
+
+/* ========================================
+   FOOTER - NEGRO JASPEADO
+   ======================================== */
+.footer-bg {
+  background-color: #2c2825 !important;
+  background-image:
+    radial-gradient(ellipse at 20% 25%, rgba(180,160,130,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 75% 10%, rgba(160,140,110,0.07) 0%, transparent 45%),
+    radial-gradient(ellipse at 55% 65%, rgba(170,150,120,0.06) 0%, transparent 55%),
+    radial-gradient(ellipse at 90% 55%, rgba(150,130,100,0.07) 0%, transparent 40%),
+    radial-gradient(ellipse at 10% 80%, rgba(180,155,125,0.06) 0%, transparent 45%),
+    radial-gradient(ellipse at 45% 90%, rgba(160,140,110,0.05) 0%, transparent 40%),
+    linear-gradient(135deg, #3a3430 0%, #252120 35%, #32302c 60%, #2a2623 80%, #353028 100%) !important;
 }

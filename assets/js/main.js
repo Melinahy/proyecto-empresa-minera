@@ -216,7 +216,7 @@ Js TABLE OF CONTENTS
 
     //>> Brand Slider Start <<//
     const brandSlider = new Swiper(".brand-slider", {
-      spaceBetween: 30,
+      spaceBetween: 40,
       speed: 1300,
       loop: true,
       centeredSlides: true,
@@ -227,13 +227,13 @@ Js TABLE OF CONTENTS
 
       breakpoints: {
         1199: {
-          slidesPerView: 5,
+          slidesPerView: 3,
         },
         991: {
-          slidesPerView: 4,
+          slidesPerView: 3,
         },
         767: {
-          slidesPerView: 3,
+          slidesPerView: 2,
         },
         575: {
           slidesPerView: 2,
@@ -279,7 +279,7 @@ Js TABLE OF CONTENTS
       speed: 1500,
       loop: true,
       autoplay: {
-        delay: 5000,
+        delay: 10000,
         disableOnInteraction: false,
       },
       navigation: {
@@ -681,4 +681,14 @@ Js TABLE OF CONTENTS
   }
 
   loader();
+
+  // Hacer todo el cuadro de servicio clickeable
+  $(document).on("click", ".service-box-items", function (e) {
+    if ($(e.target).closest("a").length) return; // si ya hizo clic en un link, no hacer nada
+    var href = $(this).find(".theme-btn-2").attr("href");
+    if (href) window.location.href = href;
+  });
+
+  $(".service-box-items").css("cursor", "pointer");
+
 })(jQuery); // End jQuery
